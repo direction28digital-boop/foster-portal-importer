@@ -42,7 +42,7 @@ BIOS_FILE = DATA / "bios.json"
 NEW_FILE = DATA / "bios-new.json"
 
 API_URL = "https://api.anthropic.com/v1/messages"
-MODEL = "claude-sonnet-4-5"
+MODEL = "claude-sonnet-5-5"
 MAX_PER_RUN = 25  # a catch-up guard; normal days add a handful
 
 SYSTEM = """You write foster-recruitment bios for The CrAZy Dog People, an Arizona \
@@ -169,7 +169,9 @@ def call_api(api_key: str, prompt: str) -> dict:
         },
         json={
             "model": MODEL,
-            "max_tokens": 1200,
+            # Sonnet 5.5 thinks before it answers and that thinking counts
+            # against max_tokens, so leave room or the JSON gets cut off.
+            "max_tokens": 4000,
             "system": SYSTEM,
             "messages": [{"role": "user", "content": prompt}],
         },
