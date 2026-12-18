@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-18T05:17:48.317919+00:00",
+  "fetched_at": "2026-12-18T11:24:37.595378+00:00",
   "source": "https://apps.pets.maricopa.gov/Priority/ (MCACC Priority Placement Portal)",
   "counts": {
     "active": 35,
-    "resolved": 11,
+    "resolved": 8,
     "parse_errors": 0
   },
   "active": [
@@ -1129,57 +1129,6 @@
     }
   ],
   "resolved": [
-    {
-      "animal_id": "A5173591",
-      "name": "Brie",
-      "nho": true,
-      "reason": "Behavior",
-      "age": "1 year",
-      "sex": "Spayed",
-      "shelter": "East",
-      "kennel": "Wing B - 131",
-      "deadline": "2026-12-14",
-      "days_left": -4,
-      "status": "TRANSFERRED",
-      "resolved": true,
-      "token": "OTMx-MjQ2-MzhB",
-      "detail_url": "https://apps.pets.maricopa.gov/priority/Details/OTMx-MjQ2-MzhB",
-      "raw": "Transferred A5173591 BRIE NHO PRIORITY: Behavior 1 year Spayed East Shelter, Wing B - 131 12/14/26"
-    },
-    {
-      "animal_id": "A5177780",
-      "name": "Teeny",
-      "nho": true,
-      "reason": "Medical",
-      "age": "8 months",
-      "sex": "Male",
-      "shelter": "West",
-      "kennel": "Wing V - 536",
-      "deadline": "2026-12-16",
-      "days_left": -2,
-      "status": "TRANSFERRED",
-      "resolved": true,
-      "token": "OTMy-MDAw-NDBB",
-      "detail_url": "https://apps.pets.maricopa.gov/priority/Details/OTMy-MDAw-NDBB",
-      "raw": "Transferred A5177780 TEENY NHO PRIORITY: Medical 8 months Male West Shelter, Wing V - 536 12/16/26"
-    },
-    {
-      "animal_id": "A5177930",
-      "name": "Jaspurr",
-      "nho": true,
-      "reason": "Medical",
-      "age": "9 weeks",
-      "sex": "Male",
-      "shelter": "West",
-      "kennel": "Wing K - 504",
-      "deadline": "2026-12-21",
-      "days_left": 3,
-      "status": "TRANSFERRED",
-      "resolved": true,
-      "token": "OTMy-MDI3-NDBB",
-      "detail_url": "https://apps.pets.maricopa.gov/priority/Details/OTMy-MDI3-NDBB",
-      "raw": "Transferred A5177930 JASPURR NHO PRIORITY: Medical 9 weeks Male West Shelter, Wing K - 504 12/21/26"
-    },
     {
       "animal_id": "A5172857",
       "name": "Trucker",
