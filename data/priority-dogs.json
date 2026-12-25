@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-25T01:25:09.389753+00:00",
+  "fetched_at": "2026-12-25T09:00:12.172111+00:00",
   "source": "https://apps.pets.maricopa.gov/Priority/ (MCACC Priority Placement Portal)",
   "counts": {
     "active": 39,
-    "resolved": 12,
+    "resolved": 10,
     "parse_errors": 1
   },
   "active": [
@@ -1257,40 +1257,6 @@
     }
   ],
   "resolved": [
-    {
-      "animal_id": "A5170735",
-      "name": "Otto",
-      "nho": true,
-      "reason": "Behavior",
-      "age": "1 year 1 month",
-      "sex": "Neutered",
-      "shelter": "West",
-      "kennel": "Wing E - 143",
-      "deadline": "2026-12-22",
-      "days_left": -3,
-      "status": "TRANSFERRED",
-      "resolved": true,
-      "token": "OTMw-NzMy-MzBB",
-      "detail_url": "https://apps.pets.maricopa.gov/priority/Details/OTMw-NzMy-MzBB",
-      "raw": "Transferred A5170735 OTTO NHO PRIORITY: Behavior 1 year 1 month Neutered West Shelter, Wing E - 143 12/22/26"
-    },
-    {
-      "animal_id": "A5174164",
-      "name": "Mcqueen",
-      "nho": true,
-      "reason": "Behavior",
-      "age": "4 years",
-      "sex": "Neutered",
-      "shelter": "West",
-      "kennel": "Wing L - 377",
-      "deadline": "2026-12-21",
-      "days_left": -4,
-      "status": "TRANSFERRED",
-      "resolved": true,
-      "token": "OTMx-MzQ5-NTJB",
-      "detail_url": "https://apps.pets.maricopa.gov/priority/Details/OTMx-MzQ5-NTJB",
-      "raw": "Transferred A5174164 MCQUEEN NHO PRIORITY: Behavior 4 years Neutered West Shelter, Wing L - 377 12/21/26"
-    },
     {
       "animal_id": "A4829555",
       "name": "Milo",
